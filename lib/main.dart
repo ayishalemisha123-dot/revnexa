@@ -3,6 +3,7 @@ import 'package:revnexa_flutter_app/Homepage.dart';
 import 'package:revnexa_flutter_app/prediction_result.dart';
 import 'package:revnexa_flutter_app/profile.dart';
 import 'package:revnexa_flutter_app/review_analysis.dart';
+import 'package:revnexa_flutter_app/splash%20screen/splash_screen.dart';
 import 'login.dart';
 
 void main() {
@@ -22,7 +23,7 @@ class RevnexaApp extends StatelessWidget {
         scaffoldBackgroundColor: const Color(0xFFF7FAF9),
         fontFamily: 'Roboto',
       ),
-      home: LoginPage(),
+      home: SplashScreen(),
     );
   }
 }
